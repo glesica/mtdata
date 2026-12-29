@@ -243246,3 +243246,136 @@
 {"agency": "MPD", "cfs_number": "2026-00015002", "latitude": 46.8216205659146, "longitude": -114.035026793072, "timestamp": "12/27/2026 11:47:55 PM", "title": "Accident - Injury"}
 {"agency": "MPD", "cfs_number": "2026-00054011", "latitude": 46.8216205659146, "longitude": -114.035026793072, "timestamp": "12/27/2026 11:47:55 PM", "title": "Accident - Injury"}
 {"agency": "MPD", "cfs_number": "2026-00054012", "latitude": 46.8779065597883, "longitude": -114.020136284136, "timestamp": "12/27/2026 11:50:50 PM", "title": "Burglary Alarm"}
+{"agency": "MCSO", "cfs_number": "2026-00026164", "latitude": 46.7433614018256, "longitude": -114.149699948091, "timestamp": "12/28/2026 12:32:59 AM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054014", "latitude": 46.8882115609451, "longitude": -114.04016577788, "timestamp": "12/28/2026 12:55:19 AM", "title": "Suspicious Activity"}
+{"agency": "MPD", "cfs_number": "2026-00054015", "latitude": 46.885616738, "longitude": -114.0171764, "timestamp": "12/28/2026 1:03:26 AM", "title": "Loud Noise Complaint"}
+{"agency": "MPD", "cfs_number": "2026-00054016", "latitude": 46.8596545632341, "longitude": -114.039562784079, "timestamp": "12/28/2026 1:19:45 AM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054017", "latitude": 46.8557485605253, "longitude": -114.009255291054, "timestamp": "12/28/2026 3:35:23 AM", "title": "Suspicious Activity"}
+{"agency": "MPD", "cfs_number": "2026-00054018", "latitude": 46.8706435589752, "longitude": -114.006028788543, "timestamp": "12/28/2026 3:54:46 AM", "title": "Burglary Alarm"}
+{"agency": "MPD", "cfs_number": "2026-00054021", "latitude": 46.885139997, "longitude": -114.017168937, "timestamp": "12/28/2026 4:20:10 AM", "title": "Suspicious Activity"}
+{"agency": "MPD", "cfs_number": "2026-00054020", "latitude": 46.8075535694019, "longitude": -114.058327791333, "timestamp": "12/28/2026 4:22:24 AM", "title": "Prowler"}
+{"agency": "MPD", "cfs_number": "2026-00054023", "latitude": 46.8721285577205, "longitude": -113.994706790525, "timestamp": "12/28/2026 5:51:58 AM", "title": "Person to be Removed"}
+{"agency": "MPD", "cfs_number": "2026-00054025", "latitude": 46.9164625577899, "longitude": -114.031840773546, "timestamp": "12/28/2026 7:08:12 AM", "title": "Camping in the City"}
+{"agency": "MCSO", "cfs_number": "2026-00001283", "latitude": 46.8153925719154, "longitude": -114.089953783269, "timestamp": "12/28/2026 7:15:28 AM", "title": "Accident - No Injury"}
+{"agency": "MCSO", "cfs_number": "2026-00026171", "latitude": 46.8153925719154, "longitude": -114.089953783269, "timestamp": "12/28/2026 7:15:28 AM", "title": "Accident - No Injury"}
+{"agency": "MCSO", "cfs_number": "2026-00026172", "latitude": 46.8632995657441, "longitude": -114.067651777612, "timestamp": "12/28/2026 7:20:47 AM", "title": "Suspicious Activity"}
+{"agency": "MPD", "cfs_number": "2026-00054028", "latitude": 46.8878965587108, "longitude": -114.017584782527, "timestamp": "12/28/2026 7:27:38 AM", "title": "Disorderly Conduct"}
+{"agency": "MPD", "cfs_number": "2026-00054029", "latitude": 46.8664667762677, "longitude": -113.976750463209, "timestamp": "12/28/2026 7:37:58 AM", "title": "Burglary Alarm"}
+{"agency": "MPD", "cfs_number": "2026-00054030", "latitude": 46.9048705592795, "longitude": -114.037204774931, "timestamp": "12/28/2026 7:54:53 AM", "title": "Criminal Mischief"}
+{"agency": "MPD", "cfs_number": "2026-00054031", "latitude": 46.8200274302332, "longitude": -114.03622957301, "timestamp": "12/28/2026 7:59:44 AM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054032", "latitude": 46.8577915611235, "longitude": -114.016923289065, "timestamp": "12/28/2026 8:18:36 AM", "title": "Harassment"}
+{"agency": "MCSO", "cfs_number": "2026-00001284", "latitude": 47.0272795559993, "longitude": -114.104317735103, "timestamp": "12/28/2026 8:26:26 AM", "title": "Moving Violation"}
+{"agency": "MCSO", "cfs_number": "2026-00026175", "latitude": 47.0272795559993, "longitude": -114.104317735103, "timestamp": "12/28/2026 8:26:26 AM", "title": "Moving Violation"}
+{"agency": "MCSO", "cfs_number": "2026-00026178", "latitude": 46.849861071, "longitude": -114.081148134, "timestamp": "12/28/2026 8:34:02 AM", "title": "Civil Standby"}
+{"agency": "MPD", "cfs_number": "2026-00054035", "latitude": 46.857296563282, "longitude": -114.038100284876, "timestamp": "12/28/2026 9:01:33 AM", "title": "Harassment"}
+{"agency": "MPD", "cfs_number": "2026-00008911", "latitude": 46.832285564046, "longitude": -114.025126792817, "timestamp": "12/28/2026 9:08:37 AM", "title": "Domestic Animal"}
+{"agency": "MPD", "cfs_number": "2026-00014472", "latitude": 46.832285564046, "longitude": -114.025126792817, "timestamp": "12/28/2026 9:08:37 AM", "title": "Domestic Animal"}
+{"agency": "MPD", "cfs_number": "2026-00015007", "latitude": 46.832285564046, "longitude": -114.025126792817, "timestamp": "12/28/2026 9:08:37 AM", "title": "Domestic Animal"}
+{"agency": "MPD", "cfs_number": "2026-00054037", "latitude": 46.8599065591743, "longitude": -113.999170792217, "timestamp": "12/28/2026 9:10:04 AM", "title": "Suspicious Activity"}
+{"agency": "MCSO", "cfs_number": "2026-00026183", "latitude": 46.9550815647574, "longitude": -114.132847744821, "timestamp": "12/28/2026 9:58:48 AM", "title": "Suspect in Vehicle"}
+{"agency": "MCSO", "cfs_number": "2026-00015009", "latitude": 46.8897955601766, "longitude": -114.033789278836, "timestamp": "12/28/2026 10:15:17 AM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054041", "latitude": 46.920287562006, "longitude": -114.077043263565, "timestamp": "12/28/2026 10:26:02 AM", "title": "Found Property"}
+{"agency": "MPD", "cfs_number": "2026-00054046", "latitude": 46.8892465597825, "longitude": -114.029401779843, "timestamp": "12/28/2026 10:54:43 AM", "title": "Civil"}
+{"agency": "MPD", "cfs_number": "2026-00054044", "latitude": 46.8671605585664, "longitude": -113.999071790695, "timestamp": "12/28/2026 11:06:37 AM", "title": "Accident - No Injury"}
+{"agency": "MPD", "cfs_number": "2026-00026189", "latitude": 46.874012, "longitude": -113.996429, "timestamp": "12/28/2026 11:23:24 AM", "title": "Assist Outside Agency"}
+{"agency": "MPD", "cfs_number": "2026-00054067", "latitude": 46.874012, "longitude": -113.996429, "timestamp": "12/28/2026 11:23:24 AM", "title": "Assist Outside Agency"}
+{"agency": "MPD", "cfs_number": "2026-00054050", "latitude": 46.8671410560772, "longitude": -113.997475134768, "timestamp": "12/28/2026 11:48:30 AM", "title": "Accident - Hit and Run"}
+{"agency": "MPD", "cfs_number": "2026-00054051", "latitude": 46.8397915641553, "longitude": -114.032412289747, "timestamp": "12/28/2026 11:52:29 AM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054052", "latitude": 46.8434545639384, "longitude": -114.033262788797, "timestamp": "12/28/2026 11:55:10 AM", "title": "Criminal Mischief"}
+{"agency": "MCSO", "cfs_number": "2026-00015011", "latitude": 46.8839185569044, "longitude": -113.996259287702, "timestamp": "12/28/2026 12:09:56 PM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054053", "latitude": 46.8782665570486, "longitude": -113.993046289556, "timestamp": "12/28/2026 12:11:41 PM", "title": "Harassment"}
+{"agency": "MCSO", "cfs_number": "2026-00015012", "latitude": 46.8694285606277, "longitude": -114.021549285653, "timestamp": "12/28/2026 12:11:42 PM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00008915", "latitude": 46.9172905600909, "longitude": -114.055483768574, "timestamp": "12/28/2026 12:22:37 PM", "title": "Assist Fire"}
+{"agency": "MPD", "cfs_number": "2026-00014476", "latitude": 46.9172905600909, "longitude": -114.055483768574, "timestamp": "12/28/2026 12:22:37 PM", "title": "Assist Fire"}
+{"agency": "MPD", "cfs_number": "2026-00015013", "latitude": 46.9172905600909, "longitude": -114.055483768574, "timestamp": "12/28/2026 12:22:37 PM", "title": "Assist Fire"}
+{"agency": "MPD", "cfs_number": "2026-00054056", "latitude": 46.9172905600909, "longitude": -114.055483768574, "timestamp": "12/28/2026 12:22:37 PM", "title": "Assist Fire"}
+{"agency": "MCSO", "cfs_number": "2026-00026193", "latitude": 46.6382212944635, "longitude": -114.073273800938, "timestamp": "12/28/2026 12:42:33 PM", "title": "Custodial/Visitation Interference"}
+{"agency": "MPD", "cfs_number": "2026-00054058", "latitude": 46.8903175568665, "longitude": -114.001146285347, "timestamp": "12/28/2026 12:52:00 PM", "title": "Welfare Check"}
+{"agency": "MPD", "cfs_number": "2026-00054059", "latitude": 46.8318085663008, "longitude": -114.047298288425, "timestamp": "12/28/2026 12:57:17 PM", "title": "Shoplifting"}
+{"agency": "MCSO", "cfs_number": "2026-00026194", "latitude": 46.944326565931, "longitude": -114.135786246529, "timestamp": "12/28/2026 12:59:52 PM", "title": "Hazards"}
+{"agency": "MPD", "cfs_number": "2026-00054060", "latitude": 46.912133558493, "longitude": -114.035310273766, "timestamp": "12/28/2026 1:01:39 PM", "title": "Shoplifting"}
+{"agency": "MCSO", "cfs_number": "2026-00001286", "latitude": 46.8846655543511, "longitude": -113.9713517926, "timestamp": "12/28/2026 1:13:17 PM", "title": "Fish and Game"}
+{"agency": "MPD", "cfs_number": "2026-00054062", "latitude": 46.8895165608284, "longitude": -114.040071277621, "timestamp": "12/28/2026 1:18:43 PM", "title": "Disorderly Conduct"}
+{"agency": "MPD", "cfs_number": "2026-00054064", "latitude": 46.8145375712866, "longitude": -114.082956284867, "timestamp": "12/28/2026 1:24:04 PM", "title": "Fraud"}
+{"agency": "MCSO", "cfs_number": "2026-00026196", "latitude": 46.9137085606108, "longitude": -114.057738268882, "timestamp": "12/28/2026 1:40:46 PM", "title": "Court Papers Served"}
+{"agency": "MCSO", "cfs_number": "2026-00015017", "latitude": 46.8666205606874, "longitude": -114.019834786598, "timestamp": "12/28/2026 1:58:26 PM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054066", "latitude": 46.8734605600476, "longitude": -114.019069785298, "timestamp": "12/28/2026 2:09:32 PM", "title": "Civil"}
+{"agency": "MCSO", "cfs_number": "2026-00015019", "latitude": 46.9005595597333, "longitude": -114.038199275648, "timestamp": "12/28/2026 2:25:25 PM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054068", "latitude": 46.8704005572252, "longitude": -113.988330292187, "timestamp": "12/28/2026 2:26:00 PM", "title": "Disorderly Conduct"}
+{"agency": "MCSO", "cfs_number": "2026-00026204", "latitude": 46.9690495701404, "longitude": -114.197769228694, "timestamp": "12/28/2026 2:28:56 PM", "title": "Needs Officer's Advice"}
+{"agency": "MPD", "cfs_number": "2026-00054071", "latitude": 46.8318085663008, "longitude": -114.047298288425, "timestamp": "12/28/2026 2:47:10 PM", "title": "Person to be Removed"}
+{"agency": "MPD", "cfs_number": "2026-00026205", "latitude": 46.8318085663008, "longitude": -114.047298288425, "timestamp": "12/28/2026 3:03:39 PM", "title": "Missing Person"}
+{"agency": "MPD", "cfs_number": "2026-00054073", "latitude": 46.8318085663008, "longitude": -114.047298288425, "timestamp": "12/28/2026 3:03:39 PM", "title": "Missing Person"}
+{"agency": "MCSO", "cfs_number": "2026-00015027", "latitude": 46.874012, "longitude": -113.996429, "timestamp": "12/28/2026 3:06:13 PM", "title": "Person Needs Assistance"}
+{"agency": "MCSO", "cfs_number": "2026-00026206", "latitude": 46.874012, "longitude": -113.996429, "timestamp": "12/28/2026 3:06:13 PM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054074", "latitude": 46.8712015580799, "longitude": -113.997537290148, "timestamp": "12/28/2026 3:06:18 PM", "title": "Accident - Hit and Run"}
+{"agency": "MPD", "cfs_number": "2026-00003876", "latitude": 46.8524545626881, "longitude": -114.028173287918, "timestamp": "12/28/2026 3:12:24 PM", "title": "Accident - Injury"}
+{"agency": "MPD", "cfs_number": "2026-00008923", "latitude": 46.8524545626881, "longitude": -114.028173287918, "timestamp": "12/28/2026 3:12:24 PM", "title": "Accident - Injury"}
+{"agency": "MPD", "cfs_number": "2026-00014485", "latitude": 46.8524545626881, "longitude": -114.028173287918, "timestamp": "12/28/2026 3:12:24 PM", "title": "Accident - Injury"}
+{"agency": "MPD", "cfs_number": "2026-00015023", "latitude": 46.8524545626881, "longitude": -114.028173287918, "timestamp": "12/28/2026 3:12:24 PM", "title": "Accident - Injury"}
+{"agency": "MPD", "cfs_number": "2026-00054075", "latitude": 46.8524545626881, "longitude": -114.028173287918, "timestamp": "12/28/2026 3:12:24 PM", "title": "Accident - Injury"}
+{"agency": "MPD", "cfs_number": "2026-00015025", "latitude": 46.8451375638978, "longitude": -114.034243788241, "timestamp": "12/28/2026 3:18:03 PM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054076", "latitude": 46.8451375638978, "longitude": -114.034243788241, "timestamp": "12/28/2026 3:18:03 PM", "title": "Person Needs Assistance"}
+{"agency": "MCSO", "cfs_number": "2026-00026207", "latitude": 46.8816955602519, "longitude": -114.027885281758, "timestamp": "12/28/2026 3:25:10 PM", "title": "Assist Outside Agency"}
+{"agency": "MPD", "cfs_number": "2026-00054079", "latitude": 46.8780595596199, "longitude": -114.018579284419, "timestamp": "12/28/2026 3:27:42 PM", "title": "Accident - No Injury"}
+{"agency": "MPD", "cfs_number": "2026-00008926", "latitude": 46.8768355587609, "longitude": -114.008985286626, "timestamp": "12/28/2026 3:29:32 PM", "title": "Medical Transfer"}
+{"agency": "MPD", "cfs_number": "2026-00014488", "latitude": 46.8768355587609, "longitude": -114.008985286626, "timestamp": "12/28/2026 3:29:32 PM", "title": "Medical Transfer"}
+{"agency": "MPD", "cfs_number": "2026-00015026", "latitude": 46.8768355587609, "longitude": -114.008985286626, "timestamp": "12/28/2026 3:29:32 PM", "title": "Medical Transfer"}
+{"agency": "MPD", "cfs_number": "2026-00054080", "latitude": 46.8768355587609, "longitude": -114.008985286626, "timestamp": "12/28/2026 3:29:32 PM", "title": "Medical Transfer"}
+{"agency": "MPD", "cfs_number": "2026-00054081", "latitude": 46.8929545602219, "longitude": -114.036835777545, "timestamp": "12/28/2026 3:33:47 PM", "title": "Hazards"}
+{"agency": "MPD", "cfs_number": "2026-00054084", "latitude": 46.8366145651218, "longitude": -114.039463788992, "timestamp": "12/28/2026 3:37:54 PM", "title": "Hazards"}
+{"agency": "MCSO", "cfs_number": "2026-00026209", "latitude": 46.8322405668921, "longitude": -114.053571287062, "timestamp": "12/28/2026 3:39:38 PM", "title": "Burglary"}
+{"agency": "MCSO", "cfs_number": "2026-00026210", "latitude": 46.6611415816043, "longitude": -114.059245822007, "timestamp": "12/28/2026 3:41:35 PM", "title": "Assault"}
+{"agency": "MPD", "cfs_number": "2026-00054082", "latitude": 46.8691405570398, "longitude": -113.985436793042, "timestamp": "12/28/2026 3:47:14 PM", "title": "Theft"}
+{"agency": "MPD", "cfs_number": "2026-00054085", "latitude": 46.8614095630892, "longitude": -114.039558283707, "timestamp": "12/28/2026 3:57:54 PM", "title": "Accident - No Injury"}
+{"agency": "MPD", "cfs_number": "2026-00054086", "latitude": 46.8798145590496, "longitude": -114.01432228491, "timestamp": "12/28/2026 4:02:20 PM", "title": "Needs Officer's Advice"}
+{"agency": "MPD", "cfs_number": "2026-00054087", "latitude": 46.8891295603444, "longitude": -114.034918778749, "timestamp": "12/28/2026 4:04:29 PM", "title": "Suspicious Activity"}
+{"agency": "MCSO", "cfs_number": "2026-00026211", "latitude": 46.9550815647574, "longitude": -114.132847744821, "timestamp": "12/28/2026 4:12:51 PM", "title": "Accident - Hit and Run"}
+{"agency": "MPD", "cfs_number": "2026-00054090", "latitude": 46.8768355587609, "longitude": -114.008985286626, "timestamp": "12/28/2026 4:57:03 PM", "title": "Disorderly Conduct"}
+{"agency": "MPD", "cfs_number": "2026-00054092", "latitude": 46.9126825625123, "longitude": -114.075873265425, "timestamp": "12/28/2026 5:11:39 PM", "title": "Forgery and Counterfeiting"}
+{"agency": "MPD", "cfs_number": "2026-00054093", "latitude": 46.8768355587609, "longitude": -114.008985286626, "timestamp": "12/28/2026 5:16:33 PM", "title": "Theft"}
+{"agency": "MPD", "cfs_number": "2026-00054094", "latitude": 46.8405475629578, "longitude": -114.021054291889, "timestamp": "12/28/2026 5:25:09 PM", "title": "Theft"}
+{"agency": "MCSO", "cfs_number": "2026-00026214", "latitude": 46.7852875753312, "longitude": -114.09932728775, "timestamp": "12/28/2026 5:30:09 PM", "title": "Missing Person"}
+{"agency": "MPD", "cfs_number": "2026-00054095", "latitude": 46.8729835578746, "longitude": -113.996952289887, "timestamp": "12/28/2026 5:43:57 PM", "title": "Non-Moving Violation"}
+{"agency": "MCSO", "cfs_number": "2026-00015033", "latitude": 46.8666205606874, "longitude": -114.019834786598, "timestamp": "12/28/2026 5:57:33 PM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054096", "latitude": 46.8967345631333, "longitude": -114.069010770217, "timestamp": "12/28/2026 6:00:34 PM", "title": "Loud Noise Complaint"}
+{"agency": "MCSO", "cfs_number": "2026-00026215", "latitude": 46.8731725577663, "longitude": -113.996025290035, "timestamp": "12/28/2026 6:03:04 PM", "title": "Assist Outside Agency"}
+{"agency": "MPD", "cfs_number": "2026-00054097", "latitude": 46.8812005580814, "longitude": -114.005785786347, "timestamp": "12/28/2026 6:05:17 PM", "title": "Suspicious Activity"}
+{"agency": "MCSO", "cfs_number": "2026-00026216", "latitude": 47.1351804047704, "longitude": -114.039674900286, "timestamp": "12/28/2026 6:11:22 PM", "title": "Intimidation"}
+{"agency": "MPD", "cfs_number": "2026-00054102", "latitude": 46.8903175568665, "longitude": -114.001146285347, "timestamp": "12/28/2026 6:14:53 PM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054101", "latitude": 46.8882295568235, "longitude": -113.998999786228, "timestamp": "12/28/2026 6:18:54 PM", "title": "Harassment"}
+{"agency": "MPD", "cfs_number": "2026-00054103", "latitude": 46.8318085663008, "longitude": -114.047298288425, "timestamp": "12/28/2026 6:27:13 PM", "title": "Burglary"}
+{"agency": "MCSO", "cfs_number": "2026-00015035", "latitude": 46.8666205606874, "longitude": -114.019834786598, "timestamp": "12/28/2026 6:28:41 PM", "title": "Person Needs Assistance"}
+{"agency": "MCSO", "cfs_number": "2026-00026217", "latitude": 46.7907955381096, "longitude": -113.730453361534, "timestamp": "12/28/2026 6:48:47 PM", "title": "Domestic Animal"}
+{"agency": "MPD", "cfs_number": "2026-00054104", "latitude": 46.8458575630769, "longitude": -114.026625289633, "timestamp": "12/28/2026 6:48:53 PM", "title": "Privacy in Communications"}
+{"agency": "MPD", "cfs_number": "2026-00054107", "latitude": 46.8458575630769, "longitude": -114.026625289633, "timestamp": "12/28/2026 6:52:38 PM", "title": "Found Property"}
+{"agency": "MPD", "cfs_number": "2026-00054108", "latitude": 46.8318085663008, "longitude": -114.047298288425, "timestamp": "12/28/2026 6:59:52 PM", "title": "Burglary"}
+{"agency": "MPD", "cfs_number": "2026-00054111", "latitude": 46.8952855604286, "longitude": -114.040813776242, "timestamp": "12/28/2026 7:07:29 PM", "title": "Shoplifting"}
+{"agency": "MPD", "cfs_number": "2026-00054113", "latitude": 46.8704635604007, "longitude": -114.02013178572, "timestamp": "12/28/2026 7:11:31 PM", "title": "Loud Noise Complaint"}
+{"agency": "MPD", "cfs_number": "2026-00054114", "latitude": 46.8859345607792, "longitude": -114.036637779081, "timestamp": "12/28/2026 7:21:17 PM", "title": "Person Needs Assistance"}
+{"agency": "MPD", "cfs_number": "2026-00054118", "latitude": 46.8691405570398, "longitude": -113.985436793042, "timestamp": "12/28/2026 7:51:21 PM", "title": "Suspicious Activity"}
+{"agency": "MPD", "cfs_number": "2026-00054119", "latitude": 46.8390355643354, "longitude": -114.033591289669, "timestamp": "12/28/2026 7:55:02 PM", "title": "Missing Person"}
+{"agency": "MCSO", "cfs_number": "2026-00026218", "latitude": 47.0031235601875, "longitude": -114.126381235825, "timestamp": "12/28/2026 7:55:30 PM", "title": "Person Needs Assistance"}
+{"agency": "MCSO", "cfs_number": "2026-00015038", "latitude": 46.8340135632821, "longitude": -114.018907793711, "timestamp": "12/28/2026 8:30:36 PM", "title": "Other Non-Criminal Incidents"}
+{"agency": "MPD", "cfs_number": "2026-00054123", "latitude": 46.8696741415942, "longitude": -114.038796020473, "timestamp": "12/28/2026 8:40:00 PM", "title": "Needs Officer's Advice"}
+{"agency": "MCSO", "cfs_number": "2026-00026224", "latitude": 46.9434985659738, "longitude": -114.135538746756, "timestamp": "12/28/2026 8:55:25 PM", "title": "Suspicious Activity"}
+{"agency": "MPD", "cfs_number": "2026-00054128", "latitude": 46.8781855598122, "longitude": -114.020604283982, "timestamp": "12/28/2026 9:11:33 PM", "title": "Driving Under the Influence"}
+{"agency": "MCSO", "cfs_number": "2026-00026226", "latitude": 46.8742705467551, "longitude": -113.886778812004, "timestamp": "12/28/2026 9:13:10 PM", "title": "Burglary Alarm"}
+{"agency": "MPD", "cfs_number": "2026-00054133", "latitude": 46.8632589950058, "longitude": -113.969801712607, "timestamp": "12/28/2026 9:50:25 PM", "title": "Suspicious Activity"}
+{"agency": "MPD", "cfs_number": "2026-00008937", "latitude": 46.8495385610152, "longitude": -114.009034792418, "timestamp": "12/28/2026 10:01:39 PM", "title": "Assist Fire"}
+{"agency": "MPD", "cfs_number": "2026-00014499", "latitude": 46.8495385610152, "longitude": -114.009034792418, "timestamp": "12/28/2026 10:01:39 PM", "title": "Assist Fire"}
+{"agency": "MPD", "cfs_number": "2026-00015041", "latitude": 46.8495385610152, "longitude": -114.009034792418, "timestamp": "12/28/2026 10:01:39 PM", "title": "Assist Fire"}
+{"agency": "MPD", "cfs_number": "2026-00054134", "latitude": 46.8495385610152, "longitude": -114.009034792418, "timestamp": "12/28/2026 10:01:39 PM", "title": "Assist Fire"}
+{"agency": "MPD", "cfs_number": "2026-00054136", "latitude": 46.8571075584087, "longitude": -113.989203294834, "timestamp": "12/28/2026 10:21:21 PM", "title": "Moving Violation"}
+{"agency": "MPD", "cfs_number": "2026-00054137", "latitude": 46.837289562685, "longitude": -114.015636293679, "timestamp": "12/28/2026 10:33:13 PM", "title": "Theft"}
+{"agency": "MPD", "cfs_number": "2026-00054138", "latitude": 46.8372985626043, "longitude": -114.01483529384, "timestamp": "12/28/2026 10:38:58 PM", "title": "Theft"}
+{"agency": "MCSO", "cfs_number": "2026-00015043", "latitude": 46.814807570331, "longitude": -114.0736142867, "timestamp": "12/28/2026 10:43:45 PM", "title": "Public Assistance (Fire)"}
+{"agency": "MPD", "cfs_number": "2026-00054139", "latitude": 46.8367945626265, "longitude": -114.014641793986, "timestamp": "12/28/2026 10:44:10 PM", "title": "Theft"}
+{"agency": "MPD", "cfs_number": "2026-00054142", "latitude": 46.8381085627488, "longitude": -114.016950293239, "timestamp": "12/28/2026 10:48:56 PM", "title": "Theft"}
+{"agency": "MPD", "cfs_number": "2026-00054144", "latitude": 46.8373165622826, "longitude": -114.011631294486, "timestamp": "12/28/2026 10:54:23 PM", "title": "Theft"}
+{"agency": "MPD", "cfs_number": "2026-00054145", "latitude": 46.8779335591184, "longitude": -114.013462785484, "timestamp": "12/28/2026 10:55:09 PM", "title": "Hazards"}
+{"agency": "MPD", "cfs_number": "2026-00008940", "latitude": 46.9034445923426, "longitude": -114.0537917242, "timestamp": "12/28/2026 10:56:05 PM", "title": "Medical Standby BLS"}
+{"agency": "MPD", "cfs_number": "2026-00014501", "latitude": 46.9034445923426, "longitude": -114.0537917242, "timestamp": "12/28/2026 10:56:05 PM", "title": "Medical Standby BLS"}
+{"agency": "MPD", "cfs_number": "2026-00015045", "latitude": 46.9034445923426, "longitude": -114.0537917242, "timestamp": "12/28/2026 10:56:05 PM", "title": "Medical Standby BLS"}
+{"agency": "MPD", "cfs_number": "2026-00054147", "latitude": 46.9034445923426, "longitude": -114.0537917242, "timestamp": "12/28/2026 10:56:05 PM", "title": "Medical Standby BLS"}
+{"agency": "MPD", "cfs_number": "2026-00054155", "latitude": 46.8903175568665, "longitude": -114.001146285347, "timestamp": "12/28/2026 11:38:14 PM", "title": "Welfare Check"}
