@@ -23,6 +23,7 @@ class Parameters(NamedTuple):
     list_stores: bool
     namespace: str
     stores: Tuple[str]
+    dry_run: bool = False
 
 
 def parse_parameters(args: List[str]) -> Parameters:
@@ -42,6 +43,11 @@ def parse_parameters(args: List[str]) -> Parameters:
         type=comma_tuple,
         help="datasets to fetch, comma-delimited",
         default=(),
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="show the selected datasets, stores and namespace without fetching or writing data",
     )
     parser.add_argument(
         "--list-datasets",
@@ -84,4 +90,5 @@ def parse_parameters(args: List[str]) -> Parameters:
         list_stores=parsed_args.list_stores,
         namespace=parsed_args.namespace,
         stores=parsed_args.stores,
+        dry_run=parsed_args.dry_run,
     )

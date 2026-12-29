@@ -29,6 +29,17 @@ To run the test suite, just run `python -m pytest`.
 To run a specific scraper, run
 `python -m mtdata -d dataset_name -s store-name`
 
+Use `--dry-run` to preview the selected datasets, stores and namespace
+without fetching data or writing files. For example:
+
+```console
+$ python -m mtdata --dry-run -d air_quality -s csv,json-lines -n reports
+Dry run (namespace: reports)
+air_quality -> csv, json-lines
+```
+
+Omit `-d` or `-s` to include all datasets or stores. The default namespace is `data`.
+
 ### Dependencies
 
 Add or update dependencies in `Pipfile`, then run
