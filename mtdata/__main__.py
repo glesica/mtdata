@@ -53,6 +53,15 @@ def _main(args: List[str]) -> None:
         for dataset in ALL_DATASETS:
             configs.append((dataset, stores))
 
+    if params.dry_run:
+        print(f"Dry run (namespace: {params.namespace})")
+        if not configs:
+            print("No datasets selected")
+        for dataset, selected_stores in configs:
+            names = ", ".join(store.name() for store in selected_stores)
+            print(f"{dataset.name()} -> {names or '(no stores)'}")
+        return
+
     registry = Registry(configs)
     results = registry.update(params.namespace)
 
