@@ -45,7 +45,9 @@ class Registry:
 
             if fetch_result.success:
                 transformer = dataset.transformer
-                transformed_data = (transformer(d) for d in fetch_result.data)
+                # Materialize the rows so every store receives the full
+                # data set instead of an exhausted iterator.
+                transformed_data = [transformer(d) for d in fetch_result.data]
                 store_results = []
                 success = True
                 for store_class in store_classes:
