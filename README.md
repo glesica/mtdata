@@ -29,6 +29,10 @@ To run the test suite, just run `python -m pytest`.
 To run a specific scraper, run
 `python -m mtdata -d dataset_name -s store-name`
 
+For example, `python -m mtdata -d air_quality -s sqlite` writes to
+`data/air_quality.db`. Each dataset gets its own database in the
+namespace directory, with one column per field in the `data` table.
+
 ### Dependencies
 
 Add or update dependencies in `Pipfile`, then run

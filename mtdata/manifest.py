@@ -4,7 +4,7 @@ from .dataset import Dataset
 from .datasets.air_quality import AirQuality
 from .datasets.missoula_911 import Missoula911
 from .datasets.mt_covid_counts import CovidCounts
-from .storage import CSVBasic, Storage, JsonLines
+from .storage import CSVBasic, Storage, JsonLines, SQLite
 
 # +----------------------------------------------------+
 # | Add new datasets below to have them made available |
@@ -25,6 +25,7 @@ ALL_DATASETS: Iterable[Type[Dataset]] = (
 ALL_STORES: Iterable[Type[Storage]] = (
     JsonLines,
     CSVBasic,
+    SQLite,
 )
 
 # +-------------------------------------+

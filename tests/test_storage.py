@@ -1,6 +1,7 @@
 import tempfile
 
-from mtdata.storage import JsonLines, CSVBasic
+from mtdata.manifest import get_store
+from mtdata.storage import JsonLines, CSVBasic, SQLite
 
 DATA = [
     {
@@ -120,3 +121,70 @@ def test_csv_storage():
 
     data = list(sto.load(name))
     assert len(data) == 3
+
+
+def test_sqlite_storage(tmp_path):
+    import sqlite3
+    from contextlib import closing
+
+    assert get_store('sqlite') is SQLite
+    sto = SQLite(str(tmp_path))
+    path = tmp_path / 'sample.db'
+    assert list(sto.load('sample')) == []
+    assert not path.exists()
+
+    assert sto.append('sample', iter(DATA), [], ['c']).success
+    with closing(sqlite3.connect(path)) as db:
+        assert db.execute('SELECT c FROM data ORDER BY rowid').fetchall() == [
+            (3,), (30,), (300,)
+        ]
+
+    sto = SQLite(str(tmp_path))
+    assert list(sto.load('sample')) == DATA
+    assert list(sto.load_backward('sample')) == DATA[::-1]
+    assert sto.append('sample', DATA, [], []).success
+    assert list(sto.load('sample')) == DATA * 2
+
+    assert sto.replace('sample', DATA).success
+    sto.append('sample', [DATA[0], DATA[2], DATA[1]], [], ['c'])
+    assert list(sto.load('sample')) == DATA + [DATA[1]]
+
+    assert sto.replace('sample', []).success
+    assert list(sto.load('sample')) == []
+    sto.append('sample', DATA, [], ['c'])
+    assert list(sto.load('sample')) == DATA
+
+
+def test_sqlite_facets(tmp_path):
+    sto = SQLite(str(tmp_path))
+    rows = [
+        {'site': 'A', 'time': 1},
+        {'site': 'B', 'time': 1},
+        {'site': 'A', 'time': 2},
+    ]
+    sto.replace('readings', rows)
+    new = [{'site': 'B', 'time': 2}, {'site': 'C', 'time': 1}]
+    sto.append('readings', rows[1:] + new, ['site'], ['time'])
+    assert list(sto.load('readings')) == rows + new
+
+
+def test_sqlite_columns(tmp_path):
+    sto = SQLite(str(tmp_path))
+    rows = [
+        {'select': '001', 'a"b': None, '_rowid_': 2},
+        {'a"b': 1.5, 'select': "O'Brien", '_rowid_': 1},
+    ]
+    sto.replace('sample', DATA)
+    sto.replace('sample', iter(rows))
+    sto.append('sample', rows, [], ['select'])
+    assert list(sto.load('sample')) == rows
+
+
+def test_sqlite_failed_replace(tmp_path):
+    import pytest
+
+    sto = SQLite(str(tmp_path))
+    sto.replace('sample', DATA)
+    with pytest.raises(ValueError):
+        sto.replace('sample', [{'a': 1}, {'a': 2, 'b': 3}])
+    assert list(sto.load('sample')) == DATA
