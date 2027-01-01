@@ -1,4 +1,6 @@
+import sqlite3
 from abc import ABC, abstractmethod
+from contextlib import closing
 from typing import Iterable, List, Optional, NamedTuple
 
 from .backward import read_backward
@@ -416,3 +418,126 @@ class CSVBasic(Storage):
         Name to path conversion that assumes the file extension.
         """
         return self.get_path(name, "csv")
+
+
+class SQLite(Storage):
+    """
+    Store each dataset in a separate SQLite database. The ``data`` table
+    has one column per field, with rows ordered by insertion. Rows in a
+    batch must have the same fields and use SQLite-compatible values.
+    """
+
+    @staticmethod
+    def name() -> str:
+        return "sqlite"
+
+    def name_to_path(self, name: str) -> str:
+        """
+        Convert a dataset name to its database path.
+        """
+        return self.get_path(name, "db")
+
+    @staticmethod
+    def _columns(fields: Iterable[str]) -> str:
+        return ", ".join('"' + field.replace('"', '""') + '"' for field in fields)
+
+    @staticmethod
+    def _rowid(fields: Iterable[str]) -> str:
+        # A dataset column can hide any of SQLite's aliases for the row ID.
+        names = {field.lower() for field in fields}
+        for alias in ("_rowid_", "rowid", "oid"):
+            if alias not in names:
+                return alias
+        raise ValueError("The fields hide all SQLite row ID aliases")
+
+    def _rows(
+        self,
+        conn: sqlite3.Connection,
+        reverse: bool,
+        latest_by: Optional[Iterable[str]] = None,
+    ) -> Iterable[Row]:
+        columns = [col[1] for col in conn.execute("PRAGMA table_info(data)")]
+        if not columns:
+            return
+
+        rowid = self._rowid(columns)
+        query = "SELECT * FROM data"
+        if latest_by is not None:
+            # Only the latest row for each facet can affect de-duplication.
+            latest = f"SELECT MAX({rowid}) FROM data"
+            if latest_by:
+                latest += f" GROUP BY {self._columns(latest_by)}"
+            query += f" WHERE {rowid} IN ({latest})"
+        order = "DESC" if reverse else "ASC"
+        conn.row_factory = sqlite3.Row
+        for row in conn.execute(f"{query} ORDER BY {rowid} {order}"):
+            yield dict(row)
+
+    def _insert(self, conn: sqlite3.Connection, data: Iterable[Row]) -> None:
+        from itertools import chain
+
+        rows = iter(data)
+        first = next(rows, None)
+        if first is None:
+            return
+
+        fields = tuple(first)
+        field_names = set(fields)
+        self._rowid(fields)  # Ensure we can retrieve the rows in order.
+        columns = self._columns(fields)
+        placeholders = ", ".join("?" for _ in fields)
+
+        def values(row: Row) -> tuple:
+            if row.keys() != field_names:
+                raise ValueError("Rows in a batch must have the same fields")
+            return tuple(row[field] for field in fields)
+
+        conn.execute(f"CREATE TABLE IF NOT EXISTS data ({columns})")
+        conn.executemany(
+            f"INSERT INTO data ({columns}) VALUES ({placeholders})",
+            (values(row) for row in chain([first], rows)),
+        )
+
+    def append(
+        self,
+        name: str,
+        data: Iterable[Row],
+        dedup_facets: Iterable[str],
+        dedup_fields: Iterable[str],
+    ) -> StoreResult:
+        facets = tuple(dedup_facets)
+        fields = tuple(dedup_fields)
+        with closing(sqlite3.connect(self.name_to_path(name))) as conn:
+            conn.execute("BEGIN")
+            if facets or fields:
+                existing = list(self._rows(conn, reverse=True, latest_by=facets))
+                if existing:
+                    data = self.dedup(existing, data, facets, fields)
+            self._insert(conn, data)
+            conn.commit()
+        return StoreResult(success=True, message="")
+
+    def _load(self, name: str, reverse: bool) -> Iterable[Row]:
+        from os import path
+
+        filename = self.name_to_path(name)
+        if path.exists(filename):
+            with closing(sqlite3.connect(filename)) as conn:
+                yield from self._rows(conn, reverse)
+
+    def load(self, name: str) -> Iterable[Row]:
+        return self._load(name, reverse=False)
+
+    def load_backward(self, name: str) -> Iterable[Row]:
+        """
+        Load the data in reverse order.
+        """
+        return self._load(name, reverse=True)
+
+    def replace(self, name: str, data: Iterable[Row]) -> StoreResult:
+        with closing(sqlite3.connect(self.name_to_path(name))) as conn:
+            conn.execute("BEGIN")
+            conn.execute("DROP TABLE IF EXISTS data")
+            self._insert(conn, data)
+            conn.commit()
+        return StoreResult(success=True, message="")
