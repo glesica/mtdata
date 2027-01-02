@@ -82,6 +82,20 @@ class Storage(ABC):
         """
 
     @abstractmethod
+    def load_backward(self, name: str) -> Iterable[Row]:
+        """
+        Read in all data in reverse order and return it as an iterable of
+        rows. The first row returned should be the row that was most
+        recently added to the store, and so on. The implementation may
+        choose to read all rows into memory or stream them through an
+        iterator.
+
+        The ``name`` is the identifier associated with the dataset being
+        stored and should be used to construct any files or tables
+        required by the storage implementation.
+        """
+
+    @abstractmethod
     def replace(self, name: str, data: Iterable[Row]) -> StoreResult:
         """
         Delete all data currently stored and replace it with the
@@ -263,8 +277,6 @@ class JsonLines(Storage):
         Load data from the store in reverse order. In other words, the
         first row returned is the row that was most recently added to
         the store, and so on.
-
-        TODO: Consider making this abstract on the base class
         """
         try:
             with open(self.name_to_path(name), "rb") as file:
@@ -365,31 +377,34 @@ class CSVBasic(Storage):
         # We have to kind of hack this because the reader doesn't have
         # support for loading a CSV backward.
 
-        # First grab the header line
-        with open(self.name_to_path(name), "r") as header_file:
-            header_line = header_file.readline()
+        try:
+            # First grab the header line
+            with open(self.name_to_path(name), "r") as header_file:
+                header_line = header_file.readline()
 
-        # Then read the file backward and parse each line, but adding
-        # the header line at the beginning of the iterator. Skip the
-        # last line of the iterator since that's the header row again.
-        with open(self.name_to_path(name), "rb") as data_file:
-            reader = DictReader(
-                chain([header_line], read_backward(data_file)),
-                quoting=QUOTE_NONNUMERIC,
-            )
+            # Then read the file backward and parse each line, but adding
+            # the header line at the beginning of the iterator. Skip the
+            # last line of the iterator since that's the header row again.
+            with open(self.name_to_path(name), "rb") as data_file:
+                reader = DictReader(
+                    chain([header_line], read_backward(data_file)),
+                    quoting=QUOTE_NONNUMERIC,
+                )
 
-            curr = next(reader, None)
-            if curr is None:
-                return
-
-            while True:
-                prev = curr
                 curr = next(reader, None)
-                if prev is not None:
-                    if curr is None:
-                        break
-                    else:
-                        yield prev
+                if curr is None:
+                    return
+
+                while True:
+                    prev = curr
+                    curr = next(reader, None)
+                    if prev is not None:
+                        if curr is None:
+                            break
+                        else:
+                            yield prev
+        except FileNotFoundError:
+            pass
 
     def replace(self, name: str, data: Iterable[Row]) -> StoreResult:
         with open(self.name_to_path(name), "w") as file:
