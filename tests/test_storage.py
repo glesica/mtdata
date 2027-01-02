@@ -1,6 +1,8 @@
 import tempfile
 
-from mtdata.storage import JsonLines, CSVBasic
+import pytest
+
+from mtdata.storage import CSVBasic, JsonLines, Storage, StoreResult
 
 DATA = [
     {
@@ -120,3 +122,54 @@ def test_csv_storage():
 
     data = list(sto.load(name))
     assert len(data) == 3
+
+
+def test_storage_load_backward_is_abstract():
+    assert "load_backward" in Storage.__abstractmethods__
+
+    class IncompleteStorage(Storage):
+        @staticmethod
+        def name():
+            return "incomplete"
+
+        def append(self, name, data, dedup_facets, dedup_fields):
+            return StoreResult(success=True, message="")
+
+        def load(self, name):
+            return []
+
+        def replace(self, name, data):
+            return StoreResult(success=True, message="")
+
+    with pytest.raises(TypeError):
+        IncompleteStorage("ns")
+
+    class CompleteStorage(IncompleteStorage):
+        def load_backward(self, name):
+            return reversed(list(self.load(name)))
+
+    sto = CompleteStorage("ns")
+    assert list(sto.load_backward("example")) == []
+
+
+def test_json_lines_load_backward(tmp_path):
+    sto = JsonLines(str(tmp_path))
+
+    assert list(sto.load_backward("missing")) == []
+
+    sto.replace("sample", DATA)
+    data = list(sto.load_backward("sample"))
+    assert data == list(reversed(DATA))
+
+
+def test_csv_load_backward(tmp_path):
+    sto = CSVBasic(str(tmp_path))
+
+    assert list(sto.load_backward("missing")) == []
+
+    sto.replace("sample", DATA)
+    data = list(sto.load_backward("sample"))
+    assert len(data) == 3
+    assert [row["a"] for row in data] == [100, 10, 1]
+    assert [row["b"] for row in data] == [200, 20, 2]
+    assert [row["c"] for row in data] == [300, 30, 3]
